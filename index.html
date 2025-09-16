@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aquatic Life - Explore the Ocean</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(to bottom, #001d3d, #003566, #0077b6, #90e0ef);
+      color: #fff;
+    }
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: rgba(0,0,50,0.7);
+    }
+    header h1 {
+      font-size: 3em;
+      margin: 0;
+      color: #90e0ef;
+    }
+    header p {
+      font-size: 1.2em;
+      color: #caf0f8;
+    }
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+    h2 {
+      font-size: 2em;
+      color: #ffd60a;
+      margin-bottom: 20px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .creature {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+      transition: transform 0.3s ease;
+    }
+    .creature:hover {
+      transform: scale(1.05);
+    }
+    .creature img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .creature p {
+      padding: 15px;
+      font-size: 1em;
+      color: #f1f1f1;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,50,0.7);
+      margin-top: 40px;
+      font-size: 0.9em;
+      color: #caf0f8;
+    }
+    footer a {
+      color: #ffd60a;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🌊 Aquatic Life 🌊</h1>
+    <p>Discover the wonders of the ocean and its fascinating creatures</p>
+  </header>
+
+  <section>
+    <h2>Meet the Ocean Friends</h2>
+    <div class="grid">
+      <div class="creature">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Clown_fish_in_the_Andaman_Coral_Reef.jpg" alt="Clownfish">
+        <p><b>Clownfish</b> – Known for its bright orange stripes and symbiotic life with sea anemones.</p>
+      </div>
+      <div class="creature">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Dolphind.jpg" alt="Dolphin">
+        <p><b>Dolphin</b> – Playful, intelligent mammals that communicate through clicks and whistles.</p>
+      </div>
+      <div class="creature">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e5/Sea_turtle_in_the_Great_Barrier_Reef.jpg" alt="Sea Turtle">
+        <p><b>Sea Turtle</b> – Gentle reptiles that have swum the oceans for more than 100 million years.</p>
+      </div>
+      <div class="creature">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/8a/Jelly_cc11.jpg" alt="Jellyfish">
+        <p><b>Jellyfish</b> – Graceful drifters with stinging tentacles, existing for 500 million years.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>🐠 Made with love for the ocean | Explore more on 
+      <a href="https://www.nationalgeographic.com/animals/" target="_blank">National Geographic</a>
+    </p>
+  </footer>
+</body>
+</html>
